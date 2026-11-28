@@ -65,6 +65,14 @@
       "group": "hived",
       "trailer": "join/namalsk/namalsk.mp4",
       "mapUrl": "https://dayz.ginfo.gg/namalsk/",
+      "info": [
+      "# About",
+      "Namalsk with the Lantia quest chain. Bring warm clothes.",
+      "",
+      "# Tips",
+      "- Carry a heat pack",
+      "- Watch for blowouts"
+],
       "leaveNotice": "Lantia quest items and rewards stay on Namalsk — store them before you switch maps.",
       "joinScreen": {
         "media": [
