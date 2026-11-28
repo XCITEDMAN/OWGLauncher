@@ -33,6 +33,7 @@
       "order": 1,
       "image": "images/deadfall.png",
        "trailer": "join/deadfall/deadfall.mp4",
+      "leaveNotice": "Escape keys and altar rewards stay on Deadfall — store them before you switch maps.",
       "group": "hived",
       "joinScreen": {
         "media": [
@@ -50,6 +51,8 @@
       "image": "images/namalsk.jpg",
       "group": "hived",
       "trailer": "join/namalsk/namalsk.mp4",
+      "mapUrl": "https://dayz.ginfo.gg/namalsk/",
+      "leaveNotice": "Lantia quest items and rewards stay on Namalsk — store them before you switch maps.",
       "joinScreen": {
         "media": [
           "join/namalsk/namalsk.mp4"
@@ -66,6 +69,7 @@
       "image": "images/hashima.jpg",
       "group": "hived",
       "trailer": "join/hashima/hashima.mp4",
+      "leaveNotice": "Hashima keycards stay on Hashima — store them before you switch maps.",
       "joinScreen": {
         "media": [
           "join/hashima/hashima.mp4"
