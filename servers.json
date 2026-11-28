@@ -7,6 +7,19 @@
   "discordInvite": "https://discord.gg/WpNuTub783",
   "music": { "soundcloud": "https://soundcloud.com/fyodor-833899602/sets/dayz-soundtrack", "title": "DayZ Ambient Music" },
   "theme": "auto",
+  "rules": {
+  "title": "OWG Server Rules",
+  "text": [
+    "# Be a good neighbor",
+    "- No cheating, exploits or duping",
+    "- Be respectful in chat and voice",
+    "",
+    "# Bases",
+    "- One base per group",
+    "",
+    "Admins have the final say."
+  ]
+},
   "groups": [
     {
       "id": "standalone",
