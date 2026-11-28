@@ -2,9 +2,18 @@
   "schemaVersion": 1,
   "source": "discord",
   "channel": "server-announcements",
-  "updated": "2026-11-27T07:45:46.670Z",
-  "keepalive": "2026-11-27T07:45:46.670Z",
+  "updated": "2026-11-28T22:44:53.208Z",
+  "keepalive": "2026-11-28T22:44:53.208Z",
   "items": [
+    {
+      "id": "1576310092587081900",
+      "timestamp": "2026-11-28T18:53:32.498000+00:00",
+      "edited": null,
+      "author": "XCITE",
+      "text": "## OWG Launcher 1.17.0\n\n### New\n- **Music while you wait** now uses SoundCloud — a slim, audio-only player that uses much less bandwidth than the old video player.\n\n### Fixed\n- After joining through the launcher, you can move your character right away — no more Alt+Tab.\n\nIf you never published 1.16.2, add this line under Fixed too:\n\n- Mods no longer show \"Steam updating\" when only their Workshop page was edited.",
+      "attachments": [],
+      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1576310092587081900"
+    },
     {
       "id": "1575705797651075177",
       "timestamp": "2026-11-27T02:52:17.358000+00:00",
@@ -85,15 +94,6 @@
       "text": "**--==OWG LAUNCHER UPDATE v1.11.1==--**\n- Replaced sounds",
       "attachments": [],
       "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1575380858473418876"
-    },
-    {
-      "id": "1575374878478176257",
-      "timestamp": "2026-11-26T04:57:20.079000+00:00",
-      "edited": null,
-      "author": "XCITE",
-      "text": "**--==OWG LAUNCHER UPDATE v1.11.0==--**\n\n- Gear icon at the bottom-right, just left of the ?. Hovering shows \"Settings — sounds, mods & joining.\"\n\n- The bottom bar now holds just Player name, the gear, the ? and the version.\n\n- The Settings page is sorted into three sections:\n**Joining: **Auto-join when mods finish, and Minimize when DayZ starts.\n**Mods:** Pre-download mods for every server, and Clean up mods (an Open button that launches the cleanup window).\n**Sounds:** Alert sounds.\n\n- Each setting has an ⓘ. Hovering over it shows a short explanation, like the pre-download one in the screenshot.\n\n- Clean up mods has moved off the server list into Settings. The server list header now only has ↻ Refresh.\n\n- Closing: the ✕, Esc, or clicking outside the page.\n\n- Settings are unchanged: existing players keep their current choices.",
-      "attachments": [],
-      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1575374878478176257"
     }
   ]
 }
