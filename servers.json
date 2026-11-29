@@ -1,25 +1,43 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-25T11:10:00-06:00",
+  "updated": "2026-11-28",
   "defaultHost": "owg.servegame.com",
   "announcementsUrl": "https://owg-announcements.andrew-t-black.workers.dev/",
-  "restarts": { "timeZone": "America/Chicago", "times": ["00:00", "04:00", "08:00", "12:00", "16:00", "20:00"] },
+  "restarts": {
+    "timeZone": "America/Chicago",
+    "times": [
+      "00:00",
+      "04:00",
+      "08:00",
+      "12:00",
+      "16:00",
+      "20:00"
+    ]
+  },
   "discordInvite": "https://discord.gg/WpNuTub783",
-  "music": { "soundcloud": "https://soundcloud.com/fyodor-833899602/sets/dayz-soundtrack", "title": "DayZ Ambient Music" },
+  "music": {
+    "soundcloud": "https://soundcloud.com/fyodor-833899602/sets/dayz-soundtrack",
+    "title": "DayZ Ambient Music"
+  },
   "theme": "auto",
   "rules": {
-  "title": "OWG Server Rules",
-  "text": [
-    "# Be a good neighbor",
-    "- No cheating, exploits or duping.",
-    "- Be respectful in chat and voice",
-    "",
-    "# Bases",
-    "- One base per group",
-    "",
-    "Admins have the final say."
-  ]
-},
+    "title": "OWG Server Rules",
+    "text": [
+      "Play fair: anything that copies, smuggles or protects gear unfairly is against the rules.",
+      "",
+      "# Do",
+      "- Log out with the in-game Exit and wait for the timer to finish.",
+      "- Read the warnings when you log out or arrive, and act on them.",
+      "- Stash map-only and base items before you leave a hive map.",
+      "- Report bugs, lost gear or duplicated items to an admin straight away.",
+      "",
+      "# Don't",
+      "- Don't Alt-F4, kill the game or pull the plug to escape a fight. Your character stays in the world for the rest of the logout timer.",
+      "- Don't try to duplicate items, for example by logging out during a server restart or joining two maps at once. Duplicates are removed and will lead to a character wipe.",
+      "- Don't try to sneak map-only items, base parts or storage onto maps that don't allow them.",
+      "- Don't leave gear on the ground and expect it to be there later."
+    ]
+  },
   "groups": [
     {
       "id": "standalone",
@@ -45,8 +63,21 @@
       "enabled": true,
       "order": 1,
       "image": "images/deadfall.png",
-       "trailer": "join/deadfall/deadfall.mp4",
-      "leaveNotice": "Escape keys and altar rewards stay on Deadfall — store them before you switch maps.",
+      "trailer": "join/deadfall/deadfall.mp4",
+      "leaveNotice": "Keys A and B, the exit key, the MAKR rifle and the Deadfall plate carrier stay on Deadfall. Stash them before you switch maps.",
+      "info": [
+        "# The OWG Hive",
+        "Namalsk, Deadfall and Hashima share one character. Log out properly on one map, join another, and you arrive with the same body, gear, health and stats. Death is hive-wide.",
+        "",
+        "# Building on Deadfall",
+        "- No base building. Allowed: medium tents, barrels, Deadfall's own crate, improvised shelters and stashes.",
+        "- Removed after a 3-minute warning: fence, watchtower and flag kits, planks, nails, combination locks, car/large/party tents, sea chests.",
+        "",
+        "# Stays on Deadfall",
+        "- Key A, Key B, the combined exit key and key case",
+        "- MAKR rifle with its magazine, ammo, ammo box and cleaning kit",
+        "- Deadfall plate carrier"
+      ],
       "group": "hived",
       "joinScreen": {
         "media": [
@@ -64,16 +95,20 @@
       "image": "images/namalsk.jpg",
       "group": "hived",
       "trailer": "join/namalsk/namalsk.mp4",
-      "mapUrl": "https://dayz.ginfo.gg/namalsk/",
+      "leaveNotice": "LEHS gear, NAC card, Lantia notes and rewards stay on Namalsk. Stash them and any base items before you switch maps.",
       "info": [
-      "# About",
-      "Namalsk with the Lantia quest chain. Bring warm clothes.",
-      "",
-      "# Tips",
-      "- Carry a heat pack",
-      "- Watch for blowouts"
-],
-      "leaveNotice": "Lantia quest items and rewards stay on Namalsk — store them before you switch maps.",
+        "# The OWG Hive",
+        "Namalsk, Deadfall and Hashima share one character. Log out properly on one map, join another, and you arrive with the same body, gear, health and stats. Death is hive-wide.",
+        "",
+        "# Building on Namalsk",
+        "- The only hive map with base building: fences, watchtowers, flags, all tents, barrels, crates and stashes.",
+        "",
+        "# Stays on Namalsk",
+        "- LEHS suit and parts, NAC access card, pulsar locator, EMAC, APAC surge module, LEHS blueprint, printer filaments, muon detector",
+        "- Athena papers, Netanya's log, Lantia notes, Phoenix logs, Designators report",
+        "- Lantia rewards (Vega 7 enzyme, oxygenated blood, NAC plate carrier and more)"
+      ],
+      "mapUrl": "https://dayz.ginfo.gg/namalsk/",
       "joinScreen": {
         "media": [
           "join/namalsk/namalsk.mp4"
@@ -90,7 +125,18 @@
       "image": "images/hashima.jpg",
       "group": "hived",
       "trailer": "join/hashima/hashima.mp4",
-      "leaveNotice": "Hashima keycards stay on Hashima — store them before you switch maps.",
+      "leaveNotice": "Keycards, the USB stick, the PID-73 device and quest notes stay on Hashima. Stash them before you switch maps.",
+      "info": [
+        "# The OWG Hive",
+        "Namalsk, Deadfall and Hashima share one character. Log out properly on one map, join another, and you arrive with the same body, gear, health and stats. Death is hive-wide.",
+        "",
+        "# Building on Hashima",
+        "- No base building, tents, barrels or crates. Improvised shelters and stashes only.",
+        "- Anything else is removed after a 3-minute warning.",
+        "",
+        "# Stays on Hashima",
+        "- Keycards 0–6, USB stick, PID-73 device, quest notes"
+      ],
       "joinScreen": {
         "media": [
           "join/hashima/hashima.mp4"
