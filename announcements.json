@@ -2,9 +2,18 @@
   "schemaVersion": 1,
   "source": "discord",
   "channel": "server-announcements",
-  "updated": "2026-11-29T03:19:35.963Z",
-  "keepalive": "2026-11-29T03:19:35.963Z",
+  "updated": "2026-11-29T20:32:47.710Z",
+  "keepalive": "2026-11-29T20:32:47.710Z",
   "items": [
+    {
+      "id": "1576679317407015084",
+      "timestamp": "2026-11-29T19:20:42.555000+00:00",
+      "edited": null,
+      "author": "XCITE",
+      "text": "# 🦉 OWG Launcher 1.21.1\n\n## 🐞 Report a Problem\n> Found a bug? Report it straight from the launcher with the new **🐞 button** in the bottom-right.\n> 🖼️ Add up to **3 screenshots**: your recent F12 screenshots show up to click, or paste a snip with **Ctrl + V**.\n> 🎥 Add **video links** (YouTube, Twitch, Medal and more) with the time to look at. *Set YouTube videos to **Unlisted**, not Private.*\n> 📄 Tick the box to send your **DayZ log files**, a big help for crashes, kicks and mod problems.\n> ⚡ **Report this** buttons on kick/crash messages and the stuck-mod checklist fill in the details for you.\n\n## 💬 Hear back from the admins\n> When an admin replies, you'll hear a chime, see a banner, and get a red **!** on the 🐞 button.\n> 📋 Read replies anytime under **My reports**.\n> 🔄 Clicking **Refresh** checks for replies right away.\n\n## ⚠️ Before you report\n> ❌ **Not for gear replacement.** Admins never replace gear, for any reason. Play at your own risk.\n> ❌ **Not for puzzle help.**\n> ✅ **Do report** broken puzzles, visual issues (like loot stuck in the floor), crashes, kicks, mod problems and launcher problems.\n> 💡 **Be detailed:** which map, exactly where you were (coordinates help most), and what you were doing.\n\n*The launcher updates itself. Just leave it open, or click Refresh.*",
+      "attachments": [],
+      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1576679317407015084"
+    },
     {
       "id": "1576422221654786149",
       "timestamp": "2026-11-29T02:19:06.151000+00:00",
@@ -85,15 +94,6 @@
       "text": "**--==OWG LAUNCHER UPDATE v1.15.3==--**\n\n### Fixed\n- The launcher no longer says DayZ crashed after a normal exit..",
       "attachments": [],
       "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1575638552451219458"
-    },
-    {
-      "id": "1575422864578838559",
-      "timestamp": "2026-11-26T08:08:00.857000+00:00",
-      "edited": null,
-      "author": "XCITE",
-      "text": "**--==OWG LAUNCHER UPDATE v1.15.0==--**\n\n### New\n- **Online now, by server** — pick a server from the drop-down to see who's on it and how long they've been playing. Shows 12 at a time; click \"Show all\" for the rest.\n- **Your hived survivor** — when you're playing a standalone server, the hived server your character was last on gets a 🦉 YOUR HIVED SURVIVOR tag, and the Hived Servers heading tells you which one it is.",
-      "attachments": [],
-      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1575422864578838559"
     }
   ]
 }
