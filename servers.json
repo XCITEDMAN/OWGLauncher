@@ -79,6 +79,7 @@
         "- Deadfall plate carrier"
       ],
       "group": "hived",
+      "mapUrl": "https://dayz.xam.nu/deadfall",
       "joinScreen": {
         "media": [
           "join/deadfall/deadfall.mp4"
@@ -137,6 +138,7 @@
         "# Stays on Hashima",
         "- Keycards 0–6, USB stick, PID-73 device, quest notes"
       ],
+      "mapUrl": "https://dayz.xam.nu/hashima",
       "joinScreen": {
         "media": [
           "join/hashima/hashima.mp4"
