@@ -22,7 +22,14 @@
   "theme": "auto",
   "about": {
   "title": "OWG - About Our Group",
-  "text": "# Who we are\nOlder Wiser Gamers started as...\n# What we're about\n- Respect first\n- Admins play too",
+  "text": [
+    "# Who we are",
+    "Write your text here.",
+    "",
+    "# What we're about",
+    "- First point",
+    "- Second point"
+  ],
   "video": "https://www.youtube.com/watch?v=eAndaNZMPGM",
   "videoDelay": 15
 }
