@@ -149,6 +149,7 @@
       "id": "the-thirst",
       "name": "The Thirst",
       "group": "standalone",
+      "mapUrl": "https://www.izurvive.com/nasdara/",
       "gamePort": 2302,
       "queryPort": 2303,
       "enabled": true,
