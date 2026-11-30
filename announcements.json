@@ -2,9 +2,18 @@
   "schemaVersion": 1,
   "source": "discord",
   "channel": "server-announcements",
-  "updated": "2026-11-29T20:32:47.710Z",
-  "keepalive": "2026-11-29T20:32:47.710Z",
+  "updated": "2026-11-30T02:10:41.611Z",
+  "keepalive": "2026-11-30T02:10:41.611Z",
   "items": [
+    {
+      "id": "1576727340279406683",
+      "timestamp": "2026-11-29T22:31:32.100000+00:00",
+      "edited": null,
+      "author": "XCITE",
+      "text": "## 🦉 OWG Launcher 1.22.1\n\n**✨ New: About Us**\n• A gold **About us** button now sits next to the launcher title\n• Opens **OWG - About Our Group**: who we are and what we're about\n• Our group video plays right inside the launcher after a 15-second countdown\n• Want to start it yourself? Click **▶ Play now**. Rather it didn't auto-play? Click **Don't auto-play** and the launcher remembers\n• Launcher music goes quiet while the video plays and comes back when you close it\n• The video stops when you close the popup or start DayZ\n\n**🔧 Fixes**\n• The music player no longer sits on top of popups (About us, bug reports and screenshots)\n• The About video now fits your window, even on smaller screens\n\n**⬇️ Updating**\nThe launcher updates itself. Just restart it if you don't see the update yet.",
+      "attachments": [],
+      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1576727340279406683"
+    },
     {
       "id": "1576679317407015084",
       "timestamp": "2026-11-29T19:20:42.555000+00:00",
@@ -85,15 +94,6 @@
       "text": "## OWG Launcher 1.15.4\n\n### Improved\n- The join splash closes when Steam has mods to download, so you can see the progress.\n- If a mod download gets stuck, new buttons help fix it: Re-download, open Steam's Downloads page, or open the mod's Workshop page.",
       "attachments": [],
       "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1575683095192141996"
-    },
-    {
-      "id": "1575638552451219458",
-      "timestamp": "2026-11-26T22:25:04.853000+00:00",
-      "edited": null,
-      "author": "XCITE",
-      "text": "**--==OWG LAUNCHER UPDATE v1.15.3==--**\n\n### Fixed\n- The launcher no longer says DayZ crashed after a normal exit..",
-      "attachments": [],
-      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1575638552451219458"
     }
   ]
 }
