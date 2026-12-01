@@ -2,9 +2,18 @@
   "schemaVersion": 1,
   "source": "discord",
   "channel": "server-announcements",
-  "updated": "2026-11-30T02:10:41.611Z",
-  "keepalive": "2026-11-30T02:10:41.611Z",
+  "updated": "2026-12-01T00:19:39.087Z",
+  "keepalive": "2026-12-01T00:19:39.087Z",
   "items": [
+    {
+      "id": "1577018536499486762",
+      "timestamp": "2026-11-30T17:48:38.689000+00:00",
+      "edited": null,
+      "author": "XCITE",
+      "text": "## 🦉 OWG Launcher 1.23.2\n\n**🔒 DayZ version check**\n• If your DayZ and a server's DayZ don't match, that server's PLAY/REJOIN is locked and tells you why. It unlocks by itself once the versions match.\n• **SERVER UPDATE**: Steam updated DayZ before the server did. After 5 minutes the launcher offers to tell the admins for you with one click.\n• **UPDATE DAYZ**: your DayZ is behind. After 5 minutes a checklist walks you through getting the update: Steam Downloads, restart Steam, disk space, verify files.\n• The launcher follows Steam's file check live and shows when it's done and whether Steam fixed anything. If DayZ still won't update, it reports it to the admins for you.\n\n**⬇️ DayZ update progress**\n• While Steam updates DayZ, the banner shows what it's doing, with size, % and speed.\n\n**📋 Patch notes**\n• A new **Patch notes** button next to About us. It glows gold, chimes and calls out when Bohemia posts new DayZ patch notes.\n\n**🎵 Music**\n• More playlists, picked at random each time you turn music on.\n• New ⏭ next-song button.\n\n**🔧 Fixes**\n• Auto-rejoin after a restart no longer joins on its own while the launcher is minimized or in the tray. You still get the chime and the REJOIN button.\n\n**⬇️ Updating**\nThe launcher updates itself. Restart it if you don't see the update yet.",
+      "attachments": [],
+      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1577018536499486762"
+    },
     {
       "id": "1576727340279406683",
       "timestamp": "2026-11-29T22:31:32.100000+00:00",
@@ -85,15 +94,6 @@
       "text": "## OWG Launcher 1.16.0\n\n### New\n\n- **Stuck mod checklist** — if a mod download gets stuck when you click PLAY, the launcher walks you through the fixes in order: re-download the mod, restart Steam, reset Steam's DayZ mod list, and verify DayZ files. Each step you've tried gets a green ✓, and the launcher joins the server as soon as the download starts.",
       "attachments": [],
       "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1575691584828215310"
-    },
-    {
-      "id": "1575683095192141996",
-      "timestamp": "2026-11-27T01:22:04.670000+00:00",
-      "edited": null,
-      "author": "XCITE",
-      "text": "## OWG Launcher 1.15.4\n\n### Improved\n- The join splash closes when Steam has mods to download, so you can see the progress.\n- If a mod download gets stuck, new buttons help fix it: Re-download, open Steam's Downloads page, or open the mod's Workshop page.",
-      "attachments": [],
-      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1575683095192141996"
     }
   ]
 }
