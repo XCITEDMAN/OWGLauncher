@@ -2,9 +2,18 @@
   "schemaVersion": 1,
   "source": "discord",
   "channel": "server-announcements",
-  "updated": "2026-12-01T16:17:47.094Z",
-  "keepalive": "2026-12-01T16:17:47.094Z",
+  "updated": "2026-12-03T16:22:19.061Z",
+  "keepalive": "2026-12-03T16:22:19.061Z",
   "items": [
+    {
+      "id": "1577698946787184652",
+      "timestamp": "2026-12-02T14:52:21.143000+00:00",
+      "edited": null,
+      "author": "XCITE",
+      "text": "## 🦉 OWG Launcher 1.24.0\n\n**🔍 New: Check all my mods** (Settings → Mods)\n• Checks every mod the OWG servers use against the Steam Workshop and what's actually on your PC\n• Lists any that are **out of date** (with the Workshop's date vs yours), **look broken**, **aren't downloaded**, or were **removed from the Workshop**\n• Fix steps with green checkmarks:\n  1. Force a re-download\n  2. Restart Steam\n  3. **Reset the mod**: the launcher deletes just that mod so Steam downloads it fresh. Your other mods aren't touched.\n  4. Still wrong? One click tells the admins, no form to fill in\n• Also linked from the stuck-mods checklist\n\n**🔄 Fresher server mod lists**\n• When a server comes back from a restart with a changed mod list, the launcher picks it up right away. No more \"pulled mod\" lock that sticks around.\n• **Refresh** now always re-reads every server's mod list\n• Hover over a server's mod line to see how fresh its mod list is\n\n**⬇️ Updating**\nThe launcher updates itself. Restart it if you don't see the update yet.",
+      "attachments": [],
+      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1577698946787184652"
+    },
     {
       "id": "1577136086487011483",
       "timestamp": "2026-12-01T01:35:44.790000+00:00",
@@ -85,15 +94,6 @@
       "text": "## OWG Launcher 1.16.2\n\n### Fixed\n- Mods no longer show \"Steam updating\" when only their Workshop page was edited.",
       "attachments": [],
       "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1575705797651075177"
-    },
-    {
-      "id": "1575698938672058440",
-      "timestamp": "2026-11-27T02:25:02.050000+00:00",
-      "edited": null,
-      "author": "XCITE",
-      "text": "## OWG Launcher 1.16.1\n\n### Improved\n- If Steam won't subscribe to a mod, the launcher now says so instead of showing \"Queued\" forever.\n- Clear message when a server lists a mod without a Steam Workshop ID.",
-      "attachments": [],
-      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1575698938672058440"
     }
   ]
 }
