@@ -2,9 +2,18 @@
   "schemaVersion": 1,
   "source": "discord",
   "channel": "server-announcements",
-  "updated": "2026-12-03T16:22:19.061Z",
-  "keepalive": "2026-12-03T16:22:19.061Z",
+  "updated": "2026-12-13T02:14:20.335Z",
+  "keepalive": "2026-12-13T02:14:20.335Z",
   "items": [
+    {
+      "id": "1581361368022515773",
+      "timestamp": "2026-12-12T17:25:30.410000+00:00",
+      "edited": null,
+      "author": "XCITE",
+      "text": "## 🦉 OWG Launcher 1.25.1\n\n**🧩 Mod version check before you join**\n• Before PLAY, REJOIN or auto-join, the launcher now checks your copy of each mod against the server's\n• Server still on an older copy of a mod you already updated? PLAY shows **MOD UPDATE** and auto-join waits, so no more getting kicked or crashing. A banner names the mod, with one-click **Tell the admins**. It unlocks by itself once the server picks up the update.\n• Server has a newer copy than you? The launcher has Steam download it before joining.\n• It learns your mods after a few minutes of normal play on each server, then checks every time\n\n**🟢 Start Steam from the launcher**\n• Steam not running? Click **Start Steam** on the red banner, on the \"Can't join yet\" message, or on **\"Steam not running — click to start\"** at the top right\n• The launcher spots Steam as soon as it's up and rechecks your mods\n\n**🔧 Fixes**\n• If Steam had been moved and couldn't be found, starting or restarting Steam could freeze the launcher. It now asks Windows to open Steam instead.\n\n**⬇️ Updating**\nThe launcher updates itself. Restart it if you don't see the update yet.",
+      "attachments": [],
+      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1581361368022515773"
+    },
     {
       "id": "1577698946787184652",
       "timestamp": "2026-12-02T14:52:21.143000+00:00",
@@ -85,15 +94,6 @@
       "text": "## OWG Launcher 1.17.0\n\n### New\n- **Music while you wait** now uses SoundCloud — a slim, audio-only player that uses much less bandwidth than the old video player.\n\n### Fixed\n- After joining through the launcher, you can move your character right away — no more Alt+Tab.\n\nIf you never published 1.16.2, add this line under Fixed too:\n\n- Mods no longer show \"Steam updating\" when only their Workshop page was edited.",
       "attachments": [],
       "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1576310092587081900"
-    },
-    {
-      "id": "1575705797651075177",
-      "timestamp": "2026-11-27T02:52:17.358000+00:00",
-      "edited": null,
-      "author": "XCITE",
-      "text": "## OWG Launcher 1.16.2\n\n### Fixed\n- Mods no longer show \"Steam updating\" when only their Workshop page was edited.",
-      "attachments": [],
-      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1575705797651075177"
     }
   ]
 }
