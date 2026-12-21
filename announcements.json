@@ -2,9 +2,18 @@
   "schemaVersion": 1,
   "source": "discord",
   "channel": "server-announcements",
-  "updated": "2026-12-13T02:14:20.335Z",
-  "keepalive": "2026-12-13T02:14:20.335Z",
+  "updated": "2026-12-21T15:09:31.073Z",
+  "keepalive": "2026-12-21T15:09:31.073Z",
   "items": [
+    {
+      "id": "1584575528529174578",
+      "timestamp": "2026-12-21T14:17:25.991000+00:00",
+      "edited": "2026-12-21T14:21:53.548000+00:00",
+      "author": "XCITE",
+      "text": "IT's Coming.  We are in the final stage of prepping the new OWG Private Hive.  We are launching with three maps DeadFall, Namalsk, and Hashima.  We will be adding more as we move forward.  If you want more information about our hive, click this link to our Discord:\n\nhttps://discord.com/channels/465912906832412672/1576451703069478942",
+      "attachments": [],
+      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1584575528529174578"
+    },
     {
       "id": "1581361368022515773",
       "timestamp": "2026-12-12T17:25:30.410000+00:00",
@@ -85,15 +94,6 @@
       "text": "# 🦉 OWG Launcher 1.18.7\n\n## ✨ New\n> 🔁 **Rejoin after a restart**: if your server restarts while you're playing, the launcher waits for it to come back, chimes, and gives you a one-click **REJOIN**. Tick **Rejoin automatically** and it'll put you back in by itself.\n> 🗺️ **Switching maps reminder**: before you move your hive survivor to another map, the launcher reminds you which quest items stay behind.\n> 🧭 **Map button** on server cards opens an interactive map.\n> 🔊 **Volume slider** for Music while you wait, and it remembers your level.\n> ⏱️ **Next check countdown** in the bottom-right shows when the launcher next checks for updates.\n\n## 🛠️ Mod updates, fixed for good\n> ✅ The launcher makes sure you have a mod's **newest version** before you join, so no more \"data verification\" errors after a mod update.\n> ⏳ If Steam hasn't started an update, the card shows a **3-minute countdown**.\n> 🔄 If Steam still hasn't started it, the launcher jumps to the top, calls it out, and offers a one-click **Restart Steam**, which is usually all it takes.\n\n## 🔧 Improved\n> ⚡ Server status now refreshes every **20 seconds**.\n> 🎵 The music player now shows the playlist's artwork on a dark background.\n> 📐 The PLAY button no longer gets pushed off a server card.\n> 💙 \"Server was restarting\" is now a friendly heads-up, not a red error.",
       "attachments": [],
       "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1576376170218524717"
-    },
-    {
-      "id": "1576310092587081900",
-      "timestamp": "2026-11-28T18:53:32.498000+00:00",
-      "edited": null,
-      "author": "XCITE",
-      "text": "## OWG Launcher 1.17.0\n\n### New\n- **Music while you wait** now uses SoundCloud — a slim, audio-only player that uses much less bandwidth than the old video player.\n\n### Fixed\n- After joining through the launcher, you can move your character right away — no more Alt+Tab.\n\nIf you never published 1.16.2, add this line under Fixed too:\n\n- Mods no longer show \"Steam updating\" when only their Workshop page was edited.",
-      "attachments": [],
-      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1576310092587081900"
     }
   ]
 }
