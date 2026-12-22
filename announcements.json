@@ -2,9 +2,18 @@
   "schemaVersion": 1,
   "source": "discord",
   "channel": "server-announcements",
-  "updated": "2026-12-21T22:35:29.089Z",
-  "keepalive": "2026-12-21T22:35:29.089Z",
+  "updated": "2026-12-22T17:41:13.949Z",
+  "keepalive": "2026-12-22T17:41:13.949Z",
   "items": [
+    {
+      "id": "1584956098186711101",
+      "timestamp": "2026-12-22T15:29:40.868000+00:00",
+      "edited": null,
+      "author": "XCITE",
+      "text": "🔥 🔥 WE ARE LIVE!!!🔥 🔥 \n\nAll hive servers have been wiped and are ready for action.",
+      "attachments": [],
+      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1584956098186711101"
+    },
     {
       "id": "1584606351462633675",
       "timestamp": "2026-12-21T16:19:54.751000+00:00",
@@ -85,15 +94,6 @@
       "text": "# 🦉 OWG Launcher 1.20.0\n\n## 💾 DayZ Settings Backup\n> Never redo your keybinds again!\n> 🔄 The launcher now saves a copy of your **keybinds, graphics and game options** automatically before you join, whenever they've changed.\n> 🖱️ **Settings → DayZ settings → Back up now** saves one anytime.\n> ⏪ **Restore…** puts any backup back. Your current settings are saved first, so you can always undo it.\n> 💡 Handy after a DayZ update, a reinstall, or a new PC.",
       "attachments": [],
       "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1576422221654786149"
-    },
-    {
-      "id": "1576412385550270566",
-      "timestamp": "2026-11-29T01:40:01.041000+00:00",
-      "edited": null,
-      "author": "XCITE",
-      "text": "# 🦉 OWG Launcher 1.19.2\n\n## 📜 Server Rules\n> The OWG rules now live right in the launcher.\n> 🔒 You'll need to read and click **I agree** before **PLAY** unlocks. Until then, the buttons say **AGREE TO RULES**.\n> 🔔 When the rules change, the launcher shows you the new version (never while you're in game) and asks you to agree again.\n> 📄 Read the rules anytime with the new **rules button** in the bottom-right.\n\n## ℹ️ Server Info\n> Every server card has a new **i** button with that server's details: map, players, mods, password, DayZ version, and the next restart times in **your** time zone.\n> 📝 Plus notes from the admins about each server.\n> ✨ The button **lights up gold** when a server's info has been updated since you last looked.\n\n## 🎨 Looks\n> 🖼️ The rules and info pop-ups now have a faded server picture (or the OWG owl) in the background, just like the Rejoin card.",
-      "attachments": [],
-      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1576412385550270566"
     }
   ]
 }
