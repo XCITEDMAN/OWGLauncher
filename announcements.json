@@ -2,9 +2,36 @@
   "schemaVersion": 1,
   "source": "discord",
   "channel": "server-announcements",
-  "updated": "2026-12-22T17:41:13.949Z",
-  "keepalive": "2026-12-22T17:41:13.949Z",
+  "updated": "2026-12-23T16:38:08.936Z",
+  "keepalive": "2026-12-23T16:38:08.936Z",
   "items": [
+    {
+      "id": "1585318885505368165",
+      "timestamp": "2026-12-23T15:31:16.105000+00:00",
+      "edited": null,
+      "author": "XCITE",
+      "text": "🟢 **Added OWG Doors and Barricades Mod**\n\nOn Namalsk, I have added our own Doors and Barricades Mod.  It is untested as it is a direct copy of a fixed version of this mod that we can hand tailor to our liking.  We will test this over the next several days and update as necessary.",
+      "attachments": [],
+      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1585318885505368165"
+    },
+    {
+      "id": "1585316220377501848",
+      "timestamp": "2026-12-23T15:20:40.689000+00:00",
+      "edited": null,
+      "author": "XCITE",
+      "text": "🦉OWG Launcher 1.26.0\n\nMore fixes for proper Discord Announcement formatting",
+      "attachments": [],
+      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1585316220377501848"
+    },
+    {
+      "id": "1585302799137374311",
+      "timestamp": "2026-12-23T14:27:20.816000+00:00",
+      "edited": null,
+      "author": "XCITE",
+      "text": "🟢  **Added Autorun Keys**\n\nTwo autorun keys added:\n+ - usual autorun key\n- - the minus key puts you in an auto-jog, doesn't use any stamina\n\n‼️ **NOTE**‼️\n\nI am working on our own mod that will add kits to build windows and barricades for buildings as an option to Vanilla Base Building on Namalsk.  I am also increasing the number of digital codelocks available on Namalsk.  The default is oddly set at one codelock, that seems low?  I have increased it to 8 and it can now spawn in above ground military locations.",
+      "attachments": [],
+      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1585302799137374311"
+    },
     {
       "id": "1584956098186711101",
       "timestamp": "2026-12-22T15:29:40.868000+00:00",
@@ -67,33 +94,6 @@
       "text": "## 🦉 OWG Launcher 1.23.2\n\n**🔒 DayZ version check**\n• If your DayZ and a server's DayZ don't match, that server's PLAY/REJOIN is locked and tells you why. It unlocks by itself once the versions match.\n• **SERVER UPDATE**: Steam updated DayZ before the server did. After 5 minutes the launcher offers to tell the admins for you with one click.\n• **UPDATE DAYZ**: your DayZ is behind. After 5 minutes a checklist walks you through getting the update: Steam Downloads, restart Steam, disk space, verify files.\n• The launcher follows Steam's file check live and shows when it's done and whether Steam fixed anything. If DayZ still won't update, it reports it to the admins for you.\n\n**⬇️ DayZ update progress**\n• While Steam updates DayZ, the banner shows what it's doing, with size, % and speed.\n\n**📋 Patch notes**\n• A new **Patch notes** button next to About us. It glows gold, chimes and calls out when Bohemia posts new DayZ patch notes.\n\n**🎵 Music**\n• More playlists, picked at random each time you turn music on.\n• New ⏭ next-song button.\n\n**🔧 Fixes**\n• Auto-rejoin after a restart no longer joins on its own while the launcher is minimized or in the tray. You still get the chime and the REJOIN button.\n\n**⬇️ Updating**\nThe launcher updates itself. Restart it if you don't see the update yet.",
       "attachments": [],
       "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1577018536499486762"
-    },
-    {
-      "id": "1576727340279406683",
-      "timestamp": "2026-11-29T22:31:32.100000+00:00",
-      "edited": null,
-      "author": "XCITE",
-      "text": "## 🦉 OWG Launcher 1.22.1\n\n**✨ New: About Us**\n• A gold **About us** button now sits next to the launcher title\n• Opens **OWG - About Our Group**: who we are and what we're about\n• Our group video plays right inside the launcher after a 15-second countdown\n• Want to start it yourself? Click **▶ Play now**. Rather it didn't auto-play? Click **Don't auto-play** and the launcher remembers\n• Launcher music goes quiet while the video plays and comes back when you close it\n• The video stops when you close the popup or start DayZ\n\n**🔧 Fixes**\n• The music player no longer sits on top of popups (About us, bug reports and screenshots)\n• The About video now fits your window, even on smaller screens\n\n**⬇️ Updating**\nThe launcher updates itself. Just restart it if you don't see the update yet.",
-      "attachments": [],
-      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1576727340279406683"
-    },
-    {
-      "id": "1576679317407015084",
-      "timestamp": "2026-11-29T19:20:42.555000+00:00",
-      "edited": null,
-      "author": "XCITE",
-      "text": "# 🦉 OWG Launcher 1.21.1\n\n## 🐞 Report a Problem\n> Found a bug? Report it straight from the launcher with the new **🐞 button** in the bottom-right.\n> 🖼️ Add up to **3 screenshots**: your recent F12 screenshots show up to click, or paste a snip with **Ctrl + V**.\n> 🎥 Add **video links** (YouTube, Twitch, Medal and more) with the time to look at. *Set YouTube videos to **Unlisted**, not Private.*\n> 📄 Tick the box to send your **DayZ log files**, a big help for crashes, kicks and mod problems.\n> ⚡ **Report this** buttons on kick/crash messages and the stuck-mod checklist fill in the details for you.\n\n## 💬 Hear back from the admins\n> When an admin replies, you'll hear a chime, see a banner, and get a red **!** on the 🐞 button.\n> 📋 Read replies anytime under **My reports**.\n> 🔄 Clicking **Refresh** checks for replies right away.\n\n## ⚠️ Before you report\n> ❌ **Not for gear replacement.** Admins never replace gear, for any reason. Play at your own risk.\n> ❌ **Not for puzzle help.**\n> ✅ **Do report** broken puzzles, visual issues (like loot stuck in the floor), crashes, kicks, mod problems and launcher problems.\n> 💡 **Be detailed:** which map, exactly where you were (coordinates help most), and what you were doing.\n\n*The launcher updates itself. Just leave it open, or click Refresh.*",
-      "attachments": [],
-      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1576679317407015084"
-    },
-    {
-      "id": "1576422221654786149",
-      "timestamp": "2026-11-29T02:19:06.151000+00:00",
-      "edited": null,
-      "author": "XCITE",
-      "text": "# 🦉 OWG Launcher 1.20.0\n\n## 💾 DayZ Settings Backup\n> Never redo your keybinds again!\n> 🔄 The launcher now saves a copy of your **keybinds, graphics and game options** automatically before you join, whenever they've changed.\n> 🖱️ **Settings → DayZ settings → Back up now** saves one anytime.\n> ⏪ **Restore…** puts any backup back. Your current settings are saved first, so you can always undo it.\n> 💡 Handy after a DayZ update, a reinstall, or a new PC.",
-      "attachments": [],
-      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1576422221654786149"
     }
   ]
 }
