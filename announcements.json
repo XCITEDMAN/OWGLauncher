@@ -2,9 +2,27 @@
   "schemaVersion": 1,
   "source": "discord",
   "channel": "server-announcements",
-  "updated": "2026-12-23T21:33:58.646Z",
-  "keepalive": "2026-12-23T21:33:58.646Z",
+  "updated": "2026-12-24T01:48:59.763Z",
+  "keepalive": "2026-12-24T01:48:59.763Z",
   "items": [
+    {
+      "id": "1585467810879111171",
+      "timestamp": "2026-12-24T01:23:02.681000+00:00",
+      "edited": null,
+      "author": "XCITE",
+      "text": "The EDO Weapons mod is having issues.  I have contacted the mod author about the situation.",
+      "attachments": [],
+      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1585467810879111171"
+    },
+    {
+      "id": "1585467800242098397",
+      "timestamp": "2026-12-24T01:23:00.145000+00:00",
+      "edited": null,
+      "author": "XCITE",
+      "text": "https://klipy.com/gifs/be-doo-be-doo-minion-1",
+      "attachments": [],
+      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1585467800242098397"
+    },
     {
       "id": "1585387641132552374",
       "timestamp": "2026-12-23T20:04:28.724000+00:00",
@@ -76,24 +94,6 @@
       "text": "## 🦉 OWG Launcher 1.25.1\n\n**🧩 Mod version check before you join**\n• Before PLAY, REJOIN or auto-join, the launcher now checks your copy of each mod against the server's\n• Server still on an older copy of a mod you already updated? PLAY shows **MOD UPDATE** and auto-join waits, so no more getting kicked or crashing. A banner names the mod, with one-click **Tell the admins**. It unlocks by itself once the server picks up the update.\n• Server has a newer copy than you? The launcher has Steam download it before joining.\n• It learns your mods after a few minutes of normal play on each server, then checks every time\n\n**🟢 Start Steam from the launcher**\n• Steam not running? Click **Start Steam** on the red banner, on the \"Can't join yet\" message, or on **\"Steam not running — click to start\"** at the top right\n• The launcher spots Steam as soon as it's up and rechecks your mods\n\n**🔧 Fixes**\n• If Steam had been moved and couldn't be found, starting or restarting Steam could freeze the launcher. It now asks Windows to open Steam instead.\n\n**⬇️ Updating**\nThe launcher updates itself. Restart it if you don't see the update yet.",
       "attachments": [],
       "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1581361368022515773"
-    },
-    {
-      "id": "1577698946787184652",
-      "timestamp": "2026-12-02T14:52:21.143000+00:00",
-      "edited": null,
-      "author": "XCITE",
-      "text": "## 🦉 OWG Launcher 1.24.0\n\n**🔍 New: Check all my mods** (Settings → Mods)\n• Checks every mod the OWG servers use against the Steam Workshop and what's actually on your PC\n• Lists any that are **out of date** (with the Workshop's date vs yours), **look broken**, **aren't downloaded**, or were **removed from the Workshop**\n• Fix steps with green checkmarks:\n  1. Force a re-download\n  2. Restart Steam\n  3. **Reset the mod**: the launcher deletes just that mod so Steam downloads it fresh. Your other mods aren't touched.\n  4. Still wrong? One click tells the admins, no form to fill in\n• Also linked from the stuck-mods checklist\n\n**🔄 Fresher server mod lists**\n• When a server comes back from a restart with a changed mod list, the launcher picks it up right away. No more \"pulled mod\" lock that sticks around.\n• **Refresh** now always re-reads every server's mod list\n• Hover over a server's mod line to see how fresh its mod list is\n\n**⬇️ Updating**\nThe launcher updates itself. Restart it if you don't see the update yet.",
-      "attachments": [],
-      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1577698946787184652"
-    },
-    {
-      "id": "1577136086487011483",
-      "timestamp": "2026-12-01T01:35:44.790000+00:00",
-      "edited": null,
-      "author": "XCITE",
-      "text": "## 🦉 OWG Launcher 1.23.3\n\n**⏰ Restart lockout**\n• **10 to 5 minutes** before a server restarts: PLAY still works, but asks first, since you'd be disconnected when it restarts.\n• **Last 5 minutes**: PLAY and REJOIN show **RESTART SOON** and are locked. No \"join anyway\". Wait for the server to come back.\n• Still on the \"join anyway?\" screen when the 5-minute mark hits? It closes. You missed your chance, survivor.\n• For a minute after the restart, the buttons show **RESTARTING** until the server's back up.\n\n**⬇️ Updating**\nThe launcher updates itself. Restart it if you don't see the update yet.",
-      "attachments": [],
-      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1577136086487011483"
     }
   ]
 }
