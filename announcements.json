@@ -2,9 +2,18 @@
   "schemaVersion": 1,
   "source": "discord",
   "channel": "server-announcements",
-  "updated": "2026-12-24T01:48:59.763Z",
-  "keepalive": "2026-12-24T01:48:59.763Z",
+  "updated": "2026-12-24T15:26:34.841Z",
+  "keepalive": "2026-12-24T15:26:34.841Z",
   "items": [
+    {
+      "id": "1585659249776791644",
+      "timestamp": "2026-12-24T14:03:45.271000+00:00",
+      "edited": null,
+      "author": "XCITE",
+      "text": "🔥🔥Everything is fixed!!!  🔥🔥",
+      "attachments": [],
+      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1585659249776791644"
+    },
     {
       "id": "1585467810879111171",
       "timestamp": "2026-12-24T01:23:02.681000+00:00",
@@ -85,15 +94,6 @@
       "text": "IT's Coming.  We are in the final stage of prepping the new OWG Private Hive.  We are launching with three maps DeadFall, Namalsk, and Hashima.  We will be adding more as we move forward.  If you want more information about our hive, click this link to our Discord:\n\nhttps://discord.com/channels/465912906832412672/1576451703069478942",
       "attachments": [],
       "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1584575528529174578"
-    },
-    {
-      "id": "1581361368022515773",
-      "timestamp": "2026-12-12T17:25:30.410000+00:00",
-      "edited": null,
-      "author": "XCITE",
-      "text": "## 🦉 OWG Launcher 1.25.1\n\n**🧩 Mod version check before you join**\n• Before PLAY, REJOIN or auto-join, the launcher now checks your copy of each mod against the server's\n• Server still on an older copy of a mod you already updated? PLAY shows **MOD UPDATE** and auto-join waits, so no more getting kicked or crashing. A banner names the mod, with one-click **Tell the admins**. It unlocks by itself once the server picks up the update.\n• Server has a newer copy than you? The launcher has Steam download it before joining.\n• It learns your mods after a few minutes of normal play on each server, then checks every time\n\n**🟢 Start Steam from the launcher**\n• Steam not running? Click **Start Steam** on the red banner, on the \"Can't join yet\" message, or on **\"Steam not running — click to start\"** at the top right\n• The launcher spots Steam as soon as it's up and rechecks your mods\n\n**🔧 Fixes**\n• If Steam had been moved and couldn't be found, starting or restarting Steam could freeze the launcher. It now asks Windows to open Steam instead.\n\n**⬇️ Updating**\nThe launcher updates itself. Restart it if you don't see the update yet.",
-      "attachments": [],
-      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1581361368022515773"
     }
   ]
 }
