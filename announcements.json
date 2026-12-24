@@ -2,9 +2,18 @@
   "schemaVersion": 1,
   "source": "discord",
   "channel": "server-announcements",
-  "updated": "2026-12-24T15:26:34.841Z",
-  "keepalive": "2026-12-24T15:26:34.841Z",
+  "updated": "2026-12-24T20:47:19.138Z",
+  "keepalive": "2026-12-24T20:47:19.138Z",
   "items": [
+    {
+      "id": "1585757085541343347",
+      "timestamp": "2026-12-24T20:32:31.135000+00:00",
+      "edited": null,
+      "author": "XCITE",
+      "text": "🔥Hive mod update incoming!!🔥",
+      "attachments": [],
+      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1585757085541343347"
+    },
     {
       "id": "1585659249776791644",
       "timestamp": "2026-12-24T14:03:45.271000+00:00",
@@ -85,15 +94,6 @@
       "text": "🦉 **OWG Launcher 1.25.2**\n\n- Fixed some formatting.",
       "attachments": [],
       "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1584606351462633675"
-    },
-    {
-      "id": "1584575528529174578",
-      "timestamp": "2026-12-21T14:17:25.991000+00:00",
-      "edited": "2026-12-21T14:21:53.548000+00:00",
-      "author": "XCITE",
-      "text": "IT's Coming.  We are in the final stage of prepping the new OWG Private Hive.  We are launching with three maps DeadFall, Namalsk, and Hashima.  We will be adding more as we move forward.  If you want more information about our hive, click this link to our Discord:\n\nhttps://discord.com/channels/465912906832412672/1576451703069478942",
-      "attachments": [],
-      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1584575528529174578"
     }
   ]
 }
