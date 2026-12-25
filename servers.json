@@ -122,7 +122,7 @@
         "Our private hive servers share one character. Log out properly on one map, join another, and you arrive with the same body, gear, health and stats. Death is hive-wide.",
         "",
         "# Building on Namalsk",
-        "- The only hive map with base building: fences, watchtowers, flags, all tents, barrels, crates and stashes.",
+        "- Base building: fences, watchtowers, flags, all tents, barrels, crates and stashes.",
         "",
         "# Stays on Namalsk",
         "- LEHS suit and parts, NAC access card, pulsar locator, EMAC, APAC surge module, LEHS blueprint, printer filaments, muon detector",
@@ -162,6 +162,34 @@
       "joinScreen": {
         "media": [
           "join/hashima/hashima.mp4"
+        ]
+      }
+    },
+    {
+      "id": "owg-iztek",
+      "name": "OWG-IZTEK",
+      "gamePort": 2802,
+      "queryPort": 2803,
+      "enabled": true,
+      "order": 4,
+      "image": "images/hashima.jpg",
+      "group": "hived",
+      "trailer": "",
+      "leaveNotice": "Keycards, vials, special stones, human/animal hearts and quest papers stay on Iztek. Stash them before you switch maps.Liquids do not transfer between maps.",
+      "info": [
+        "# The OWG Hive",
+        "Our private hive servers share one character. Log out properly on one map, join another, and you arrive with the same body, gear, health and stats. Death is hive-wide.",
+        "",
+        "# Building on Hashima",
+        "- Base building: fences, watchtowers, flags, all tents, barrels, crates and stashes.",
+        "",
+        "# Stays on Hashima",
+        "- Keycards, vials, special stones, human/animal hearts and quest papers."
+      ],
+      "mapUrl": "https://dayz.xam.nu/iztek",
+      "joinScreen": {
+        "media": [
+          ""
         ]
       }
     },
