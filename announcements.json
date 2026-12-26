@@ -2,9 +2,18 @@
   "schemaVersion": 1,
   "source": "discord",
   "channel": "server-announcements",
-  "updated": "2026-12-25T20:16:27.835Z",
-  "keepalive": "2026-12-25T20:16:27.835Z",
+  "updated": "2026-12-26T00:12:19.990Z",
+  "keepalive": "2026-12-26T00:12:19.990Z",
   "items": [
+    {
+      "id": "1586164890484342837",
+      "timestamp": "2026-12-25T23:32:59.410000+00:00",
+      "edited": null,
+      "author": "XCITE",
+      "text": "🦉 **OWG Launcher 1.26.1**\n\nFixed issue with map pre-roll media",
+      "attachments": [],
+      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1586164890484342837"
+    },
     {
       "id": "1586112102639214654",
       "timestamp": "2026-12-25T20:03:13.807000+00:00",
@@ -85,15 +94,6 @@
       "text": "🦉OWG Launcher 1.26.0\n\nMore fixes for proper Discord Announcement formatting",
       "attachments": [],
       "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1585316220377501848"
-    },
-    {
-      "id": "1585302799137374311",
-      "timestamp": "2026-12-23T14:27:20.816000+00:00",
-      "edited": null,
-      "author": "XCITE",
-      "text": "🟢  **Added Autorun Keys**\n\nTwo autorun keys added:\n+ - usual autorun key\n- - the minus key puts you in an auto-jog, doesn't use any stamina\n\n‼️ **NOTE**‼️\n\nI am working on our own mod that will add kits to build windows and barricades for buildings as an option to Vanilla Base Building on Namalsk.  I am also increasing the number of digital codelocks available on Namalsk.  The default is oddly set at one codelock, that seems low?  I have increased it to 8 and it can now spawn in above ground military locations.",
-      "attachments": [],
-      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1585302799137374311"
     }
   ]
 }
