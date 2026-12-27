@@ -2,9 +2,18 @@
   "schemaVersion": 1,
   "source": "discord",
   "channel": "server-announcements",
-  "updated": "2026-12-26T00:12:19.990Z",
-  "keepalive": "2026-12-26T00:12:19.990Z",
+  "updated": "2026-12-27T00:37:43.059Z",
+  "keepalive": "2026-12-27T00:37:43.059Z",
   "items": [
+    {
+      "id": "1586513081788407861",
+      "timestamp": "2026-12-26T22:36:34.686000+00:00",
+      "edited": null,
+      "author": "XCITE",
+      "text": "🟢 **Several Changes**\n\nSeveral changes made on Namalsk and in preparation for the launch of Iztek.\n\nNamalsk has fewer Designators at spawn and at certain locations, also the chances of them spawning have been decreased.  Some of the clothing numbers have been adjusted on Namalsk and Deadfall.\n\nIztek is coming with an all new problem to deal with... Drones.  And they will surprise you in their behavior.",
+      "attachments": [],
+      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1586513081788407861"
+    },
     {
       "id": "1586164890484342837",
       "timestamp": "2026-12-25T23:32:59.410000+00:00",
@@ -85,15 +94,6 @@
       "text": "🟢 **Added OWG Doors and Barricades Mod**\n\nOn Namalsk, I have added our own Doors and Barricades Mod.  It is untested as it is a direct copy of a fixed version of this mod that we can hand tailor to our liking.  We will test this over the next several days and update as necessary.",
       "attachments": [],
       "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1585318885505368165"
-    },
-    {
-      "id": "1585316220377501848",
-      "timestamp": "2026-12-23T15:20:40.689000+00:00",
-      "edited": null,
-      "author": "XCITE",
-      "text": "🦉OWG Launcher 1.26.0\n\nMore fixes for proper Discord Announcement formatting",
-      "attachments": [],
-      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1585316220377501848"
     }
   ]
 }
