@@ -2,9 +2,27 @@
   "schemaVersion": 1,
   "source": "discord",
   "channel": "server-announcements",
-  "updated": "2026-12-27T00:37:43.059Z",
-  "keepalive": "2026-12-27T00:37:43.059Z",
+  "updated": "2026-12-27T18:38:17.038Z",
+  "keepalive": "2026-12-27T18:38:17.038Z",
   "items": [
+    {
+      "id": "1586791263590416517",
+      "timestamp": "2026-12-27T17:01:58.396000+00:00",
+      "edited": null,
+      "author": "XCITE",
+      "text": "Also, as a reminder, The Thirst will be taken offline in 4 days.",
+      "attachments": [],
+      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1586791263590416517"
+    },
+    {
+      "id": "1586790401551900693",
+      "timestamp": "2026-12-27T16:58:32.870000+00:00",
+      "edited": null,
+      "author": "XCITE",
+      "text": "🔥🔥🔥IZTEK IS LIVE🔥🔥🔥\n\nIztek is open and live on the hive.  Enjoy!  Be prepared to sweat like mad!",
+      "attachments": [],
+      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1586790401551900693"
+    },
     {
       "id": "1586513081788407861",
       "timestamp": "2026-12-26T22:36:34.686000+00:00",
@@ -76,24 +94,6 @@
       "text": "https://klipy.com/gifs/be-doo-be-doo-minion-1",
       "attachments": [],
       "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1585467800242098397"
-    },
-    {
-      "id": "1585387641132552374",
-      "timestamp": "2026-12-23T20:04:28.724000+00:00",
-      "edited": null,
-      "author": "XCITE",
-      "text": "🟢 **Completed FPS fixes for Hashima**\n\nCompleted all FPS fixes for Hashima island.  Game will run better in certain areas.",
-      "attachments": [],
-      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1585387641132552374"
-    },
-    {
-      "id": "1585318885505368165",
-      "timestamp": "2026-12-23T15:31:16.105000+00:00",
-      "edited": null,
-      "author": "XCITE",
-      "text": "🟢 **Added OWG Doors and Barricades Mod**\n\nOn Namalsk, I have added our own Doors and Barricades Mod.  It is untested as it is a direct copy of a fixed version of this mod that we can hand tailor to our liking.  We will test this over the next several days and update as necessary.",
-      "attachments": [],
-      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1585318885505368165"
     }
   ]
 }
