@@ -60,10 +60,6 @@
   },
   "groups": [
     {
-      "id": "standalone",
-      "title": "Standalone Servers"
-    },
-    {
       "id": "hived",
       "title": "OWG Public Hived Servers"
     }
