@@ -2,9 +2,36 @@
   "schemaVersion": 1,
   "source": "discord",
   "channel": "server-announcements",
-  "updated": "2026-12-28T02:23:26.580Z",
-  "keepalive": "2026-12-28T02:23:26.580Z",
+  "updated": "2026-12-28T20:44:20.053Z",
+  "keepalive": "2026-12-28T20:44:20.053Z",
   "items": [
+    {
+      "id": "1587145443530375304",
+      "timestamp": "2026-12-28T16:29:21.474000+00:00",
+      "edited": null,
+      "author": "XCITE",
+      "text": "‼️ Server is back online‼️",
+      "attachments": [],
+      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1587145443530375304"
+    },
+    {
+      "id": "1587121062657789973",
+      "timestamp": "2026-12-28T14:52:28.621000+00:00",
+      "edited": null,
+      "author": "XCITE",
+      "text": "‼️ SERVER RECEIVING WINDOWS UPDATES‼️",
+      "attachments": [],
+      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1587121062657789973"
+    },
+    {
+      "id": "1587117918607515752",
+      "timestamp": "2026-12-28T14:39:59.021000+00:00",
+      "edited": null,
+      "author": "XCITE",
+      "text": "🟢 **NEW SETTINGS**\n\nIztek and Namalsk - reduced the number of AI Survivors\n\nALL SERVERS - Set player dead body time to 45 minutes",
+      "attachments": [],
+      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1587117918607515752"
+    },
     {
       "id": "1586910414141259777",
       "timestamp": "2026-12-28T00:55:26.101000+00:00",
@@ -67,33 +94,6 @@
       "text": "🟢 Build Anywhere\n\nJust added build anywhere to Namalsk, Iztek will also have base building.",
       "attachments": [],
       "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1586112102639214654"
-    },
-    {
-      "id": "1586079368965390338",
-      "timestamp": "2026-12-25T17:53:09.491000+00:00",
-      "edited": null,
-      "author": "XCITE",
-      "text": "🟢 Adjusted New Spawn Settings on Deadfall\n\nNew Spawns on Deadfall receive a stone knife and a single heatbuff + to start with.  Increased the amount of hunting clothing available.",
-      "attachments": [],
-      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1586079368965390338"
-    },
-    {
-      "id": "1585757085541343347",
-      "timestamp": "2026-12-24T20:32:31.135000+00:00",
-      "edited": null,
-      "author": "XCITE",
-      "text": "🔥Hive mod update incoming!!🔥",
-      "attachments": [],
-      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1585757085541343347"
-    },
-    {
-      "id": "1585659249776791644",
-      "timestamp": "2026-12-24T14:03:45.271000+00:00",
-      "edited": null,
-      "author": "XCITE",
-      "text": "🔥🔥Everything is fixed!!!  🔥🔥",
-      "attachments": [],
-      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1585659249776791644"
     }
   ]
 }
