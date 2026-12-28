@@ -2,9 +2,27 @@
   "schemaVersion": 1,
   "source": "discord",
   "channel": "server-announcements",
-  "updated": "2026-12-27T18:38:17.038Z",
-  "keepalive": "2026-12-27T18:38:17.038Z",
+  "updated": "2026-12-28T02:23:26.580Z",
+  "keepalive": "2026-12-28T02:23:26.580Z",
   "items": [
+    {
+      "id": "1586910414141259777",
+      "timestamp": "2026-12-28T00:55:26.101000+00:00",
+      "edited": null,
+      "author": "XCITE",
+      "text": "🟢 **BASE BUILDING FIXES**\n\nExpansion base building has been added to Namalsk and Iztek.",
+      "attachments": [],
+      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1586910414141259777"
+    },
+    {
+      "id": "1586909702384525394",
+      "timestamp": "2026-12-28T00:52:36.405000+00:00",
+      "edited": null,
+      "author": "XCITE",
+      "text": "🟢 LOOT FIXES ON DEADFALL\n\nMany loot fixes and coldness was fixed on Deadfall.",
+      "attachments": [],
+      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1586909702384525394"
+    },
     {
       "id": "1586791263590416517",
       "timestamp": "2026-12-27T17:01:58.396000+00:00",
@@ -76,24 +94,6 @@
       "text": "🔥🔥Everything is fixed!!!  🔥🔥",
       "attachments": [],
       "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1585659249776791644"
-    },
-    {
-      "id": "1585467810879111171",
-      "timestamp": "2026-12-24T01:23:02.681000+00:00",
-      "edited": null,
-      "author": "XCITE",
-      "text": "The EDO Weapons mod is having issues.  I have contacted the mod author about the situation.",
-      "attachments": [],
-      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1585467810879111171"
-    },
-    {
-      "id": "1585467800242098397",
-      "timestamp": "2026-12-24T01:23:00.145000+00:00",
-      "edited": null,
-      "author": "XCITE",
-      "text": "https://klipy.com/gifs/be-doo-be-doo-minion-1",
-      "attachments": [],
-      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1585467800242098397"
     }
   ]
 }
