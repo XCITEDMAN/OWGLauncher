@@ -2,9 +2,18 @@
   "schemaVersion": 1,
   "source": "discord",
   "channel": "server-announcements",
-  "updated": "2026-12-28T20:44:20.053Z",
-  "keepalive": "2026-12-28T20:44:20.053Z",
+  "updated": "2026-12-29T18:54:49.013Z",
+  "keepalive": "2026-12-29T18:54:49.013Z",
   "items": [
+    {
+      "id": "1587462770138419234",
+      "timestamp": "2026-12-29T13:30:18.033000+00:00",
+      "edited": null,
+      "author": "XCITE",
+      "text": "🟢 **KILLFEED MOD**\n\nWe have our own Killfeed mod.  You can change the volume of the soundsand turn things on and off by pressing ESC in the upper right corner.  Let me know about any bugs you find.",
+      "attachments": [],
+      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1587462770138419234"
+    },
     {
       "id": "1587145443530375304",
       "timestamp": "2026-12-28T16:29:21.474000+00:00",
@@ -85,15 +94,6 @@
       "text": "🦉 **OWG Launcher 1.26.1**\n\nFixed issue with map pre-roll media",
       "attachments": [],
       "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1586164890484342837"
-    },
-    {
-      "id": "1586112102639214654",
-      "timestamp": "2026-12-25T20:03:13.807000+00:00",
-      "edited": null,
-      "author": "XCITE",
-      "text": "🟢 Build Anywhere\n\nJust added build anywhere to Namalsk, Iztek will also have base building.",
-      "attachments": [],
-      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1586112102639214654"
     }
   ]
 }
