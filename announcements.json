@@ -2,9 +2,18 @@
   "schemaVersion": 1,
   "source": "discord",
   "channel": "server-announcements",
-  "updated": "2026-12-30T00:02:19.964Z",
-  "keepalive": "2026-12-30T00:02:19.964Z",
+  "updated": "2026-12-31T21:57:00.081Z",
+  "keepalive": "2026-12-31T21:57:00.081Z",
   "items": [
+    {
+      "id": "1588269272860332043",
+      "timestamp": "2026-12-31T18:55:03.266000+00:00",
+      "edited": null,
+      "author": "XCITE",
+      "text": "🟢 **PARTY UPDATE**\n\nWhen you create a party in the hive, the same party works on every map.  Markers for your party are kept on every map and even if you add new members on a different map, they will be in your Hive Party from now on.\n\nThis will also play a part in the upcoming Nemesis Project.",
+      "attachments": [],
+      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1588269272860332043"
+    },
     {
       "id": "1587595771618926784",
       "timestamp": "2026-12-29T22:18:48.057000+00:00",
@@ -87,15 +96,6 @@
       "text": "🔥🔥🔥IZTEK IS LIVE🔥🔥🔥\n\nIztek is open and live on the hive.  Enjoy!  Be prepared to sweat like mad!",
       "attachments": [],
       "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1586790401551900693"
-    },
-    {
-      "id": "1586513081788407861",
-      "timestamp": "2026-12-26T22:36:34.686000+00:00",
-      "edited": null,
-      "author": "XCITE",
-      "text": "🟢 **Several Changes**\n\nSeveral changes made on Namalsk and in preparation for the launch of Iztek.\n\nNamalsk has fewer Designators at spawn and at certain locations, also the chances of them spawning have been decreased.  Some of the clothing numbers have been adjusted on Namalsk and Deadfall.\n\nIztek is coming with an all new problem to deal with... Drones.  And they will surprise you in their behavior.",
-      "attachments": [],
-      "url": "https://discord.com/channels/465912906832412672/1574990825346048000/1586513081788407861"
     }
   ]
 }
